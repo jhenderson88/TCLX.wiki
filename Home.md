@@ -49,9 +49,9 @@ State index 1, State index 2, matrix element (NOT B(E2)), multipolarity
 
 This is all of the information the code needs, and can be passed simply as:
 
-> TCLX *myclx = new TCLX()
+> TCLX *myclx = new TCLX();
 
-> myclx->GrabData("filename.txt","v")
+> myclx->GrabData("filename.txt","v");
 
 Where "v" is the verbose option.
 
@@ -92,7 +92,7 @@ In order to convert them into cross sections and print them, one can do:
 
 Which will print them to file. Alternatively, if a graphical representation is all you're after:
 
-> myclx->StateCrossSections(1)->Draw()
+> myclx->StateCrossSections(1)->Draw();
 
 Will draw a TSpline3 of your cross section. Again note that the indices here are different from those in the input file.
 
