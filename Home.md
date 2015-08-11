@@ -1,6 +1,6 @@
 # Welcome to the TCLX wiki!
 
-TCLX is a C++ Coulomb excitation code based on the Fortran CLX code written by H. Ower and modified by J. Gerl, using similar syntax and the same methodology. It uses the ROOT and GSL libraries to perform the necessary integrations. 
+TCLX is a C++ Coulomb excitation code based on the Fortran CLX code (written by H. Ower and modified by J. Gerl), using similar syntax and the same methodology. It uses the ROOT and GSL libraries to perform the necessary integrations. 
 
 # Compilation requirements
 
