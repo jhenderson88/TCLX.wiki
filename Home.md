@@ -6,12 +6,12 @@ TCLX is a C++ Coulomb excitation code based on the Fortran CLX code written by H
 
 TCLX requires that the MathMore ROOT libraries are compiled on your machine. These include a number of GSL functions, which simplifies things considerably. Instructions on compilation of ROOT with the MathMore libraries can be found online, [here](https://root.cern.ch/drupal/content/installing-root-source).
 
-In order to successfully compile TCLX, the MathMore libraries must be explicitly loaded on ROOT startup. This can most simply be achieved by adding the lines:
- 
-`gsystem->Load("libMathMore.so")
-gsystem->Load("libMathCore.so")`
+In order to compile the TCLX libraries, use the makefile. This has been shamelessly modified from the [GRSISort](https://github.com/GRIFFINCollaboration/GRSISort) makefile, and hence looks very similar.
 
-to your rootlogon file. 
+Once the libTCLX.so library has been compiled, one can simply load it in ROOT:
+> .L libTCLX.so 
+
+Or alternatively in your rootlogon file.
 
 # Running the TCLX code
 
