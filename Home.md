@@ -40,8 +40,7 @@ Line 5: The beam energy (in MeV)
 
 Line 6: Theta minimum, maximum and the step size
 
-Lines 7 - 7+number of states: State information in the following form
-
+Lines 7 - 7+number of states: State information in the following form:
 State index (incremental integers starting from 1), State J, State E (MeV), State parity (1 = +, 0=-), State K
 Note that parity and K are not yet properly implemented in the integration.
 
