@@ -29,14 +29,22 @@ In order to pass this information to the code, there are three options.
 This is the standard method and is certainly the best option if you're likely to need a large number of states or will want to repeat the calculation with only slight tweaks. The format of the file is as follows:
 
 Line 1: The title. This is ignored by the code, but is useful for keeping track.
+
 Line 2: The number of states we're going to be using.
+
 Line 3: The projectile Z and A
+
 Line 4: The target Z and A
+
 Line 5: The beam energy (in MeV)
+
 Line 6: Theta minimum, maximum and the step size
+
 Lines 7 - 7+number of states: State information in the following form
+
 State index (incremental integers starting from 1), State J, State E (MeV), State parity (1 = +, 0=-), State K
 Note that parity and K are not yet properly implemented in the integration.
+
 Remaining lines: Transition information, in the following form:
 State index 1, State index 2, matrix element (NOT B(E2)), multipolarity
 
