@@ -93,3 +93,11 @@ Which will print them to file. Alternatively, if a graphical representation is a
 > myclx->StateCrossSections(1)->Draw()
 
 Will draw a TSpline3 of your cross section. Again note that the indices here are different from those in the input file.
+
+# Defaults/assumptions/things not yet implemented
+
+Currently, the default is for particle excitation. If you want to do target excitation, enter "t" as the second option for the GrabData function.
+
+As of now, magnetic transitions are not included. They will be, once I get around to it.
+
+All cross sections are given in b/sr.
