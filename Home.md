@@ -50,6 +50,7 @@ State index 1, State index 2, matrix element (NOT B(E2)), multipolarity
 This is all of the information the code needs, and can be passed simply as:
 
 > TCLX *myclx = new TCLX()
+
 > myclx->GrabData("filename.txt","v")
 
 Where "v" is the verbose option.
@@ -58,6 +59,7 @@ Where "v" is the verbose option.
 
 This is not recommended for large calculations (the probability of a mistake tends to 1), but can be done, as follows:
 > TCLX *myclx = new TCLX();
+
 > myclx->SetupCLXReaction();
 
 You will then be prompted to manually enter the various variables.
