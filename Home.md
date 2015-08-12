@@ -25,7 +25,8 @@ It can also be included in a macro, for example in the Run.C macro included.
 
 # Running the TCLX code
 
-TCLX requires a number of inputs from the user in order to be able to calculate Coulomb excitation cross sections. Required information:
+TCLX requires a number of inputs from the user in order to be able to calculate Coulomb excitation cross sections.  
+Required information:  
 Target and projectile A and Z values,
 Beam energy (in MeV),
 States of interest and associated energies (in MeV), J values and parities,
