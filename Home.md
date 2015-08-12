@@ -109,6 +109,8 @@ Which will print them to file. Alternatively, if a graphical representation is a
 
 Will draw a TSpline3 of your cross section. Again note that the indices here are different from those in the input file.
 
+Note that all cross sections output by the TCLX functions are differential cross sections (b/sr). They can be convert to cross-sections (b) with the TExperiment class...
+
 # TExperiment
 
 The TExperiment class is used to turn our TCLX outputs into some nice, meaningful information. The primary use is to turn the probabilities and cross-sections calculated by TCLX into yields that might be expected over the course of an experiment. Examples are given in Run.C.
