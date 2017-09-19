@@ -18,7 +18,13 @@ Additionally, in order to use the MathMore libraries, they must be loaded on sta
 
 > gSystem->Load("libMathCore.so");
 
-Alternatively, you can just include the two lines above in your rootlogon.C file.
+It has also been found that you might need to include:
+
+> gSystem->Load("libMatrix.so");
+
+> gSystem->Load("libHist.so");
+
+Alternatively, you can just include the lines above in your rootlogon.C file.
 
 In order to compile the TCLX libraries, use the makefile. This has been shamelessly modified from the [GRSISort](https://github.com/GRIFFINCollaboration/GRSISort) makefile, and hence looks very similar.
 
@@ -111,7 +117,7 @@ In order to convert them into cross sections and print them, one can do:
 
 Which will print them to file. Alternatively, if a graphical representation is all you're after:
 
-> myclx->StateCrossSections(1)->Draw();
+> myclx->StateCrossSection(1)->Draw();
 
 Will draw a TSpline3 of your cross section. Again note that the indices here are different from those in the input file.
 
